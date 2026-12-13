@@ -10,6 +10,8 @@
 | Planted-error detection | **10 / 10**, 0 false alarms on a clean review |
 | One full run | about $3.21 and 71 min for a post · $13.73 to $14.85 and 89 to 97 min for a paper |
 
+*Source code is kept private and is available on request.*
+
 ## Five routes
 
 | Input | Output |
